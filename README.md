@@ -27,6 +27,13 @@ The product also includes a Telegram Mini App, AI Companion, backend services, a
 - Integration groundwork for external trading services.
 - Automated tests and GitHub Actions workflows.
 
+## Latest technical audit
+
+- [Full technical audit — English](docs/technical-audit.en.md)
+- [Полный технический аудит — русский](docs/technical-audit.ru.md)
+
+The audit is pinned to the reviewed private-source commit and distinguishes implemented code, operational status, unfinished work and verification limits.
+
 ## Architecture and technology
 
 The codebase uses TypeScript and JavaScript, with Cloudflare Workers, Durable Objects, KV and SQLite for serverless application infrastructure. The product integrates with Telegram Mini Apps and Bot API, Gemini for AI functionality, Hyperliquid market data interfaces, and a Walt MCP/OAuth integration layer.
