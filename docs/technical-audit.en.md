@@ -30,7 +30,7 @@ The central distinction is between code being present, code being tested, code b
 
 The reviewed private `main` tree contains:
 - 169 tracked tree entries;
-- 28 files under `src/`;
+- 26 source files under `src/` (28 tree entries including the `src/strategy` and `src/trading` directories);
 - 29 files under `test/` (including one shared test helper);
 - 17 GitHub Actions workflow files.
 
